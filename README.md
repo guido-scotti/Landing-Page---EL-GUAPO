@@ -21,6 +21,7 @@ The layout adjusts to different screen sizes for an optimal user experience on m
 [🔗 View Website](https://github.com/guido-scotti/El-Guapo-Del-Puerto)  
 
 ## 📁 Project Structure
+```
 proyect-landing/
 ├── index.html
 ├── .gitignore
@@ -32,7 +33,7 @@ proyect-landing/
 │ ├── Iconos/
 │ └── Resto/
 └── README.md
-
+```
 ## 📌 Setup
 
 To run this project locally, just clone the repository and open `index.html` in your browser.
