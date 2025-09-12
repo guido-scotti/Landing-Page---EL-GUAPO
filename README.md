@@ -21,7 +21,7 @@ The layout adjusts to different screen sizes for an optimal user experience on m
 [🔗 View Website](https://github.com/guido-scotti/El-Guapo-Del-Puerto)  
 
 ## 📁 Project Structure
-📁 proyect-landing/
+proyect-landing/
 ├── index.html
 ├── .gitignore
 ├── CSS/
@@ -29,7 +29,7 @@ The layout adjusts to different screen sizes for an optimal user experience on m
 ├── js/
 │ └── script.js
 ├── Images/
-│ └── Iconos/
+│ ├── Iconos/
 │ └── Resto/
 └── README.md
 
